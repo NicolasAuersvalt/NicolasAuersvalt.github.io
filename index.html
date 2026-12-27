@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nícolas Auersvalt · Computer Engineering</title>
+<meta name="description" content="Portfolio of Nícolas Auersvalt Marques, Computer Engineering student at UTFPR: software development, computer vision and robotics.">
+<link rel="icon" href="https://github.com/NicolasAuersvalt.png">
+<style>
+:root{
+  --bg:#0e1116; --panel:#161b22; --line:#262d36; --text:#e6e9ee; --muted:#9aa4b2;
+  --accent:#ec8404; --accent-soft:rgba(236,132,4,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(14,17,22,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+nav .brand{font-weight:700;color:var(--text);letter-spacing:.2px}
+nav ul{display:flex;gap:22px;list-style:none;font-size:14px}
+nav ul a{color:var(--muted)}
+nav ul a:hover{color:var(--text);text-decoration:none}
+
+header{padding:88px 0 64px}
+.hero{display:flex;gap:36px;align-items:center}
+.hero img{width:132px;height:132px;border-radius:50%;border:3px solid var(--accent);object-fit:cover;flex:none}
+.eyebrow{color:var(--accent);font-size:14px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase}
+h1{font-size:44px;line-height:1.1;margin:8px 0 14px;letter-spacing:-.5px}
+.lead{color:var(--muted);font-size:18px;max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-size:15px;font-weight:600;border:1px solid var(--line);color:var(--text);background:var(--panel)}
+.btn:hover{border-color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#111}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin-bottom:26px;letter-spacing:-.2px}
+h2 span{color:var(--accent)}
+
+.about p{color:var(--muted);max-width:720px}
+.about p+p{margin-top:12px}
+
+.timeline{display:grid;gap:18px}
+.item{display:grid;grid-template-columns:150px 1fr;gap:20px}
+.item .when{color:var(--muted);font-size:14px;padding-top:3px}
+.item h3{font-size:17px}
+.item .org{color:var(--accent);font-weight:500}
+.item p{color:var(--muted);font-size:15px;margin-top:4px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 14px}
+.tag{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.links{display:flex;gap:16px;font-size:14px;font-weight:600}
+
+.awards{display:grid;gap:14px}
+.award{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.award .icon{font-size:24px;line-height:1}
+.award p{color:var(--muted);font-size:15px}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.skills h3{font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+
+.contact p{color:var(--muted);margin-bottom:22px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+
+@media (max-width:680px){
+  nav ul{display:none}
+  header{padding:56px 0 40px}
+  .hero{flex-direction:column;align-items:flex-start;gap:22px}
+  h1{font-size:34px}
+  .item{grid-template-columns:1fr;gap:2px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Nícolas Auersvalt</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#recognitions">Recognitions</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap hero">
+    <img src="https://github.com/NicolasAuersvalt.png" alt="Nícolas Auersvalt">
+    <div>
+      <div class="eyebrow">Computer Engineering · UTFPR</div>
+      <h1>Nícolas Auersvalt Marques</h1>
+      <p class="lead">Software development, computer vision and robotics. I build Python applications backed by SQL databases, research action recognition for drones and train my problem solving in competitive programming.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See projects</a>
+        <a class="btn" href="https://github.com/NicolasAuersvalt" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/nicolas-auersvalt/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about" class="about">
+  <div class="wrap">
+    <h2><span>01.</span> About</h2>
+    <p>I’m a 23-year-old Computer Engineering student at the Federal University of Technology – Paraná (UTFPR, Curitiba), where I’ve studied since 2023, graduating in July 2028. I currently serve as IEEE Student Branch Chair at UTFPR.</p>
+    <p>My undergraduate research focuses on human action recognition on embedded hardware for drone control. Before that, I worked on autonomous drones with the Gralha Bots team, and as a software development intern I built automations, APIs and database integrations in Python.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2><span>02.</span> Experience</h2>
+    <div class="timeline">
+      <div class="item">
+        <div class="when">05/2026 – present</div>
+        <div><h3>Undergraduate Researcher · <span class="org">UTFPR</span></h3>
+        <p>Human action recognition on embedded hardware for drone control, comparing YOLO26 and YOLOv8 on a custom dataset. Advisor: Prof. Marco Aurélio Wehrmeister.</p></div>
+      </div>
+      <div class="item">
+        <div class="when">10/2026 – present</div>
+        <div><h3>Member · <span class="org">Projeto Jupiter – USP</span></h3></div>
+      </div>
+      <div class="item">
+        <div class="when">08/2026 – 12/2026</div>
+        <div><h3>Software Development Intern · <span class="org">Grupo Pinho</span></h3>
+        <p>Python and Selenium automations, APIs and SQL database integrations.</p></div>
+      </div>
+      <div class="item">
+        <div class="when">09/2026 – 12/2026</div>
+        <div><h3>Teaching Assistant, Introduction to Statistics · <span class="org">UTFPR</span></h3>
+        <p>Supported students in the course, 15 hours per week.</p></div>
+      </div>
+      <div class="item">
+        <div class="when">03/2025 – 09/2026</div>
+        <div><h3>Member · <span class="org">Gralha Bots</span></h3>
+        <p>Autonomous drone team: ROS, simulation (Gazebo) and computer vision. Bronze trophy at CBR 2025, Flying Robots League.</p></div>
+      </div>
+      <div class="item">
+        <div class="when">from 02/2027</div>
+        <div><h3>Member · <span class="org">PET Engenharia de Computação (PETECO)</span></h3>
+        <p>Selected for the MEC Tutorial Education Program at UTFPR: teaching, research and outreach.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2><span>03.</span> Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Stocky</h3>
+        <p>Inventory control for companies with multiple sellers, with per-user login and access levels.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">MySQL</span></div>
+        <div class="links"><a href="https://stockyapp.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/NicolasAuersvalt/Stocky" target="_blank" rel="noopener">Code</a></div>
+      </article>
+      <article class="card">
+        <h3>SparkUFPR</h3>
+        <p>Mobile crowd sensing from Wi-Fi Syslog events: occupancy, dwell time and origin–destination flows, with a real-time dashboard.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">UDP sockets</span><span class="tag">SQLite</span><span class="tag">Streamlit</span></div>
+        <div class="links"><a href="https://github.com/NicolasAuersvalt/SparkUFPR" target="_blank" rel="noopener">Code</a></div>
+      </article>
+      <article class="card">
+        <h3>LambdaLabs</h3>
+        <p>Interactive lab covering computer graphics, the Hill cipher and shortest paths in graphs.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">NetworkX</span><span class="tag">Plotly</span></div>
+        <div class="links"><a href="https://lambdalabs.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/NicolasAuersvalt/LambdaLabs" target="_blank" rel="noopener">Code</a></div>
+      </article>
+      <article class="card">
+        <h3>WebAppIris</h3>
+        <p>Clustering and dimensionality reduction on the Iris dataset: KMeans, PCA and hierarchical clustering.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Pandas</span></div>
+        <div class="links"><a href="https://github.com/NicolasAuersvalt/webAppIris" target="_blank" rel="noopener">Code</a></div>
+      </article>
+      <article class="card">
+        <h3>CriminalPlotter</h3>
+        <p>Robotics project.</p>
+        <div class="tags"><span class="tag">Robotics</span></div>
+        <div class="links"><a href="https://github.com/NicolasAuersvalt/CriminalPlotter" target="_blank" rel="noopener">Code</a></div>
+      </article>
+      <article class="card">
+        <h3>Competitive Programming</h3>
+        <p>Solutions from contests and training: 300+ problems solved.</p>
+        <div class="tags"><span class="tag">C++</span><span class="tag">Algorithms</span><span class="tag">Data structures</span></div>
+        <div class="links"><a href="https://github.com/NicolasAuersvalt/Competitive-Programming" target="_blank" rel="noopener">Code</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="recognitions">
+  <div class="wrap">
+    <h2><span>04.</span> Recognitions &amp; leadership</h2>
+    <div class="awards">
+      <div class="award"><div class="icon">🥉</div><div><h3>Third Place, CBR 2025 – Flying Robots League</h3><p>Bronze trophy at the Brazilian Robotics Competition with the Gralha Bots team.</p></div></div>
+      <div class="award"><div class="icon">🎖️</div><div><h3>First Problem Solved, UTF.c 2025</h3><p>University programming contest with the Magna team, 6th overall.</p></div></div>
+      <div class="award"><div class="icon">🎖️</div><div><h3>First Problem Solved, UTF.c 2024</h3><p>University programming contest with the Magna team, 7th overall.</p></div></div>
+      <div class="award"><div class="icon">⚡</div><div><h3>IEEE Student Branch Chair, UTFPR</h3><p>Since 04/2026; also IEEE TechX ambassador and member of the IEEE SAC governance subcommittee.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2><span>05.</span> Skills</h2>
+    <div class="skills">
+      <div><h3>Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">C++</span><span class="tag">C</span><span class="tag">SQL</span><span class="tag">HTML</span></div></div>
+      <div><h3>Data &amp; ML</h3><div class="tags"><span class="tag">Pandas</span><span class="tag">scikit-learn</span><span class="tag">OpenCV</span><span class="tag">YOLO</span></div></div>
+      <div><h3>Robotics</h3><div class="tags"><span class="tag">ROS / ROS2</span><span class="tag">PX4</span><span class="tag">Gazebo</span><span class="tag">Arduino</span></div></div>
+      <div><h3>Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">Linux</span><span class="tag">Streamlit</span><span class="tag">Selenium</span><span class="tag">MySQL</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2><span>06.</span> Contact</h2>
+    <p>Open to internships in software development, data and computer vision. The best way to reach me is by e-mail.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:nicolasauersvalt@gmail.com">nicolasauersvalt@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/nicolas-auersvalt/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/NicolasAuersvalt" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Nícolas Auersvalt Marques · Curitiba, Brazil</div></footer>
+</body>
+</html>
